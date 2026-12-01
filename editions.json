@@ -1,6 +1,19 @@
 {
-  "latest_edition": 181,
+  "latest_edition": 182,
   "editions": [
+    {
+      "edition": 182,
+      "date": "2026-11-29",
+      "day_of_week": "Sunday",
+      "filename": "2026-11-29.html",
+      "headline": "Bitcoin Closes the Holiday Weekend Within $450 of Its Record Low as the Bulls Rally Past Indiana for a Third Straight Win",
+      "teaser": "Bitcoin slipped another 0.6% to roughly $58,720, leaving it only about $450 above this publication's all-time tracked low of ~$58,278 — nearly 29% below its mid-November high as the holiday weekend ends. Friday's S&P close of 7,653.07 stands until Monday's December open, Brent held near $118 through a twenty-second straight quiet week in the Gulf, and the 30-year mortgage holds at 7.21%. Matas Buzelis capped a 17-point comeback as the Bulls edged the Pacers 108-107, the Blackhawks host Minnesota tonight, a small randomized trial finds omega-3 capsules trimmed some ambulatory blood-pressure readings, and Chicago gets a soaking Sunday rain before a sunny, colder Monday.",
+      "stats": {
+        "btc": 58723.71,
+        "sp500": 7653.07,
+        "mortgage_30yr": "7.21%"
+      }
+    },
     {
       "edition": 181,
       "date": "2026-11-28",
