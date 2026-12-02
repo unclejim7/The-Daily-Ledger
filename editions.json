@@ -1,6 +1,19 @@
 {
-  "latest_edition": 184,
+  "latest_edition": 185,
   "editions": [
+    {
+      "edition": 185,
+      "date": "2026-12-02",
+      "day_of_week": "Wednesday",
+      "filename": "2026-12-02.html",
+      "headline": "Bitcoin Gives Back Its Bounce as Wall Street Pauses Ahead of Next Week's Fed Decision",
+      "teaser": "Bitcoin's two-day recovery stalled, with BTC sliding roughly 1.9% to about $59,560 and cutting its cushion above this publication's all-time tracked low to about $1,280, roughly half of Tuesday's margin. Equities paused after two green sessions (S&P -0.3% to 7,675.96) ahead of Friday's jobs report and next week's Fed meeting, Brent held near $118 through a twenty-fifth straight quiet week in the Gulf, and the 30-year mortgage stayed at 7.21% ahead of Thursday's Freddie Mac reading. The Bulls rallied from 17 down to beat the Knicks 123-117 for a fourth straight win, a Cochrane review finds turmeric offers little or no meaningful relief for knee arthritis pain, and Chicago turned foggy and milder.",
+      "stats": {
+        "btc": 59559.05,
+        "sp500": 7675.96,
+        "mortgage_30yr": "7.21%"
+      }
+    },
     {
       "edition": 184,
       "date": "2026-12-01",
