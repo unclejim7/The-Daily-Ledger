@@ -1,6 +1,19 @@
 {
-  "latest_edition": 185,
+  "latest_edition": 186,
   "editions": [
+    {
+      "edition": 186,
+      "date": "2026-12-03",
+      "day_of_week": "Thursday",
+      "filename": "2026-12-03.html",
+      "headline": "Bitcoin Plunges 11% to a New All-Time Tracked Low as Fed Hike Bets Rattle Wall Street",
+      "teaser": "Bitcoin broke decisively through this publication's all-time tracked low, plunging roughly 11.1% to about $52,970, more than $5,300 below the old ~$58,278 floor, amid heavy long liquidations and firming bets on a Fed rate hike next week. Equities slid (S&P -0.7% to 7,622.23) ahead of Friday's jobs report, Brent held near $118 through a twenty-sixth straight quiet week in the Gulf, and the 30-year mortgage sat at 7.21% ahead of today's Freddie Mac reading. The Bulls host Cleveland tonight chasing a fifth straight win, a 25-year follow-up of the COURAGE trial finds stents did not cut heart attacks or deaths in patients with stable heart disease, and Chicago turned unseasonably mild.",
+      "stats": {
+        "btc": 52970.67,
+        "sp500": 7622.23,
+        "mortgage_30yr": "7.21%"
+      }
+    },
     {
       "edition": 185,
       "date": "2026-12-02",
