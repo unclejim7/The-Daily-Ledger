@@ -1,6 +1,19 @@
 {
-  "latest_edition": 186,
+  "latest_edition": 187,
   "editions": [
+    {
+      "edition": 187,
+      "date": "2026-12-04",
+      "day_of_week": "Friday",
+      "filename": "2026-12-04.html",
+      "headline": "Bitcoin Sinks Another 3% to a Fresh Low Near $51,200 as Wall Street Braces for the Jobs Report",
+      "teaser": "Bitcoin extended Thursday's breakdown, sliding another 3.3% to about $51,206, a new all-time tracked low roughly $7,070 under the old ~$58,278 floor and nearly 38% below its mid-November high. Equities slipped for a third session (S&P -0.4% to 7,591.74) ahead of this morning's November jobs report, with a Fed hike next week priced at better than 90%; Brent held near $118 through a twenty-seventh straight quiet week in the Gulf, and Freddie Mac's 30-year rate rose to 7.26%. The Cavaliers snapped the Bulls' four-game win streak 116-104, Nashville blanked the Blackhawks 6-0, a Lancet Infectious Diseases study finds dengue infections up 13-fold worldwide since 1990, and Chicago hits 60°F after morning rain.",
+      "stats": {
+        "btc": 51205.58,
+        "sp500": 7591.74,
+        "mortgage_30yr": "7.26%"
+      }
+    },
     {
       "edition": 186,
       "date": "2026-12-03",
