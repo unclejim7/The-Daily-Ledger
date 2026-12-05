@@ -1,6 +1,19 @@
 {
-  "latest_edition": 187,
+  "latest_edition": 188,
   "editions": [
+    {
+      "edition": 188,
+      "date": "2026-12-05",
+      "day_of_week": "Saturday",
+      "filename": "2026-12-05.html",
+      "headline": "Bitcoin Crashes 14% Below $45,000 as November Payrolls Shrink and a Fed Hike Still Looms",
+      "teaser": "Bitcoin collapsed another 14.0% to about $44,027, a third straight all-time tracked low, blowing through $50,000 and now some 46.6% below its mid-November high and 25.5% lower than a week ago. November payrolls unexpectedly fell by 6,000 with another 78,000 revised away, yet the Fed is still expected to hike a quarter point Wednesday; stocks fell a fourth day (S&P -1.1% to 7,508.23), Brent held near $118 through a twenty-eighth straight quiet week in the Gulf, and the 30-year mortgage stays at 7.26%. St. Louis blanked the Blackhawks 3-0, the 9-2 Bears host Jacksonville in Sunday's rain, a Nature Metabolism study links glucosamine use to faster progression from mild cognitive impairment to dementia, and Chicago reaches 57°F after morning rain.",
+      "stats": {
+        "btc": 44026.56,
+        "sp500": 7508.23,
+        "mortgage_30yr": "7.26%"
+      }
+    },
     {
       "edition": 187,
       "date": "2026-12-04",
