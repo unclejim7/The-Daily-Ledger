@@ -1,6 +1,19 @@
 {
-  "latest_edition": 189,
+  "latest_edition": 190,
   "editions": [
+    {
+      "edition": 190,
+      "date": "2026-12-07",
+      "day_of_week": "Monday",
+      "filename": "2026-12-07.html",
+      "headline": "Bitcoin Jumps 5.8% Back Above $47,700 as Stocks Snap a Four-Day Slide and the 10-2 Bears Rout Jacksonville in the Rain",
+      "teaser": "Bitcoin jumped 5.8% to about $47,719, its second straight gain, climbing roughly $3,690 off its record low though still 19.7% below a week ago and about 42% under its mid-November high. Stocks snapped a four-day slide (S&P +0.5% to 7,545.02) as the Fed opens its two-day meeting Tuesday with a quarter-point hike priced at roughly 95%; Brent held near $118 through a thirtieth straight quiet week in the Gulf, and the 30-year mortgage stays at 7.26%. Caleb Williams threw three touchdown passes as the Bears beat Jacksonville 27-9 in the rain for a seventh straight win, Edmonton beat the Blackhawks 4-2, a PNAS study finds 20 minutes of cycling protected memory after a sleepless night about as well as a 90-minute nap, and Chicago turns sunny and breezy near 40°F.",
+      "stats": {
+        "btc": 47718.51,
+        "sp500": 7545.02,
+        "mortgage_30yr": "7.26%"
+      }
+    },
     {
       "edition": 189,
       "date": "2026-12-06",
