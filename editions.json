@@ -1,6 +1,19 @@
 {
-  "latest_edition": 191,
+  "latest_edition": 192,
   "editions": [
+    {
+      "edition": 192,
+      "date": "2026-12-10",
+      "day_of_week": "Thursday",
+      "filename": "2026-12-10.html",
+      "headline": "Fed Hikes to 4.00%–4.25% and Pencils In More for 2027; Bitcoin Slips Back Below $48,000",
+      "teaser": "The Fed raised rates a quarter point to 4.00%–4.25% in a unanimous 12-0 vote, and its median projection points to roughly 4.6% by the end of 2027, implying at least two more hikes. Bitcoin slipped about 1.0% to roughly $47,951, snapping a three-reading win streak though still some $3,900 (8.9%) above its record low; stocks wobbled and finished little changed (S&P -0.1% to 7,524.61) ahead of this morning's November CPI. Brent held near $118 through a thirty-second straight quiet week in the Gulf and the 30-year mortgage sits at 7.26% ahead of today's Freddie Mac reading. The Bulls visit Orlando and the Blackhawks visit Winnipeg tonight, a Nature Health study uses AI to mine 400,000 Reddit posts for GLP-1 side effects that trials rarely recorded, and Chicago turns cloudy with a 50% chance of midday showers near 40°F.",
+      "stats": {
+        "btc": 47950.51,
+        "sp500": 7524.61,
+        "mortgage_30yr": "7.26%"
+      }
+    },
     {
       "edition": 191,
       "date": "2026-12-09",
