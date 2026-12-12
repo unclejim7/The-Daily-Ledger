@@ -1,6 +1,19 @@
 {
-  "latest_edition": 192,
+  "latest_edition": 193,
   "editions": [
+    {
+      "edition": 193,
+      "date": "2026-12-11",
+      "day_of_week": "Friday",
+      "filename": "2026-12-11.html",
+      "headline": "Inflation Holds at 3.7% as Gas Prices Tumble; Stocks Rally, but Bitcoin Slides 2.5% Toward $46,700",
+      "teaser": "November CPI held at 3.7% from a year earlier as an 8.6% drop in gasoline pulled monthly prices down 0.1%, while core prices rose 0.2% for the month and 2.9% for the year, lifting stocks a day after the Fed's hike (S&P +0.6% to 7,569.80). Bitcoin missed the rally, sliding about 2.5% to roughly $46,745, a second straight drop that leaves it just $2,700 (6.2%) above its record low and 8.7% below a week ago. Brent held near $118 through a thirty-third straight quiet week in the Gulf, and Freddie Mac's 30-year rate ticked up to 7.29%. Josh Giddey's late floater lifted the Bulls past Orlando 106-101, Winnipeg handed the Blackhawks a fifth straight loss 5-2, a JAMA Network Open study finds 13% of new U.S. lung cancer patients never smoked, and Chicago turns cloudier near 42°F ahead of a windy 55°F Saturday.",
+      "stats": {
+        "btc": 46745.11,
+        "sp500": 7569.8,
+        "mortgage_30yr": "7.29%"
+      }
+    },
     {
       "edition": 192,
       "date": "2026-12-10",
