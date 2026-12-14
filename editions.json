@@ -1,6 +1,19 @@
 {
-  "latest_edition": 193,
+  "latest_edition": 194,
   "editions": [
+    {
+      "edition": 194,
+      "date": "2026-12-13",
+      "day_of_week": "Sunday",
+      "filename": "2026-12-13.html",
+      "headline": "Bitcoin Rebounds 2.3% Toward $47,800 as Stocks Give Back Part of Their CPI Rally; the 10-2 Bears Chase an Eighth Straight Win in Miami",
+      "teaser": "Bitcoin rose about 2.3% since Friday's edition to roughly $47,819, snapping a two-reading slide and widening its cushion above the record low to about $3,800 (8.6%); it is now 6.0% higher than a week ago, though still some 42% under its mid-November high. Stocks gave back part of Thursday's CPI rally on Friday (S&P -0.3% to 7,546.18) but still finished the week 0.5% higher, Brent held near $118 through a thirty-fourth straight quiet week in the Gulf, and the 30-year mortgage stays at 7.29%. Utah scored three short-handed goals in a 7-1 rout that extended the Blackhawks' losing streak to six, the 10-2 Bears visit 1-11 Miami at noon chasing an eighth straight win, the Bulls host 19-5 Houston, a STOP-HER2 trial finds most patients with long-stable metastatic HER2-positive breast cancer stayed progression-free a year after pausing treatment, and Chicago turns partly sunny near 43°F before a colder week.",
+      "stats": {
+        "btc": 47818.87,
+        "sp500": 7546.18,
+        "mortgage_30yr": "7.29%"
+      }
+    },
     {
       "edition": 193,
       "date": "2026-12-11",
