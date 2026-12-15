@@ -1,6 +1,19 @@
 {
-  "latest_edition": 194,
+  "latest_edition": 195,
   "editions": [
+    {
+      "edition": 195,
+      "date": "2026-12-15",
+      "day_of_week": "Tuesday",
+      "filename": "2026-12-15.html",
+      "headline": "Bitcoin Sinks 5.5% to About $45,200, Back Within 3% of Its Record Low; the Bears Win an Eighth Straight but Lose Devin Bush",
+      "teaser": "Bitcoin fell about 5.5% since Sunday's edition to roughly $45,196, erasing its weekend bounce and leaving it just $1,169 (2.7%) above its record low and 6.7% below where it stood on Fed decision day. Stocks slipped ahead of a data-heavy week (S&P -0.6% to 7,500.91, its lowest close since early August), Brent held near $118 through a thirty-fifth straight quiet week in the Gulf, and the 30-year mortgage stays at 7.29%. The Bears beat Miami 29-23 for an eighth straight win but lost Devin Bush to a torn ACL, the Bulls upset Houston 115-107 before falling 125-120 to the Heat, a CMAJ study of 10 million adults links heavy anticholinergic drug use to higher atrial fibrillation risk, and Chicago turns sunny but cold near 35°F.",
+      "stats": {
+        "btc": 45195.77,
+        "sp500": 7500.91,
+        "mortgage_30yr": "7.29%"
+      }
+    },
     {
       "edition": 194,
       "date": "2026-12-13",
