@@ -1,6 +1,19 @@
 {
-  "latest_edition": 195,
+  "latest_edition": 196,
   "editions": [
+    {
+      "edition": 196,
+      "date": "2026-12-16",
+      "day_of_week": "Wednesday",
+      "filename": "2026-12-16.html",
+      "headline": "Bitcoin Breaks Below Its Record Low to About $43,750 as Stocks Rise on Mixed Wholesale Prices; Retail Sales Up Next",
+      "teaser": "Bitcoin fell about 3.2% since Tuesday's edition to roughly $43,751, slipping about $275 (0.6%) below its December 5 low for a new all-time tracked low — and it fell even as stocks rose. The S&P 500 gained 0.5% to 7,538.47 and the Nasdaq 1.0% as November producer prices dipped 0.1% on cheaper gasoline, though core prices rose 0.4%, double forecasts; retail sales land this morning. Brent held near $118 through a thirty-sixth straight quiet week in the Gulf and the 30-year mortgage stays at 7.29%. The Bulls host Utah tonight, the 11-2 Bears head to Buffalo Saturday without Devin Bush, a Northwestern study ties long-term cannabis use to more broken sleep that users don't notice, and 1 to 2 inches of snow could slick Thursday's commute.",
+      "stats": {
+        "btc": 43751.09,
+        "sp500": 7538.47,
+        "mortgage_30yr": "7.29%"
+      }
+    },
     {
       "edition": 195,
       "date": "2026-12-15",
