@@ -1,6 +1,19 @@
 {
-  "latest_edition": 197,
+  "latest_edition": 198,
   "editions": [
+    {
+      "edition": 198,
+      "date": "2026-12-18",
+      "day_of_week": "Friday",
+      "filename": "2026-12-18.html",
+      "headline": "Jobless Claims Drop to 181,000 as Layoffs Hit a 57-Year Low; Stocks Slip on Rate Fears and Bitcoin Eases 1.7% to About $44,530",
+      "teaser": "Initial jobless claims fell by 14,000 to 181,000, well below forecasts, and the four-week average dropped to 187,000, the lowest since 1969 — though continuing claims rose to about 1.68 million. Stocks slipped on the prospect of a Fed that keeps hiking (S&P -0.4% to 7,530.85), and Bitcoin fell about 1.7% since Thursday's edition to roughly $44,526, still about $500 above its December 5 low and $775 above its record low of ~$43,751. Brent held near $118 through a thirty-eighth straight quiet week in the Gulf and the 30-year mortgage ticked up to 7.31%. D'Andre Swift is cleared for the 11-2 Bears' Saturday night game in Buffalo, the Blackhawks open the Global Series in Düsseldorf and the Bulls visit San Antonio, a large Japanese study ties COVID-19 to nearly double the risk of autoimmune arthritis, and today is dry in the mid-30s with the 50s ahead.",
+      "stats": {
+        "btc": 44526.2,
+        "sp500": 7530.85,
+        "mortgage_30yr": "7.31%"
+      }
+    },
     {
       "edition": 197,
       "date": "2026-12-17",
