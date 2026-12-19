@@ -1,6 +1,19 @@
 {
-  "latest_edition": 198,
+  "latest_edition": 199,
   "editions": [
+    {
+      "edition": 199,
+      "date": "2026-12-19",
+      "day_of_week": "Saturday",
+      "filename": "2026-12-19.html",
+      "headline": "Bitcoin Jumps 5.9% to About $47,160, Its Biggest One-Edition Gain Since August; the Bulls Stun the Spurs and the 11-2 Bears Can Clinch Tonight in Buffalo",
+      "teaser": "Bitcoin rose about 5.9% since Friday's edition to roughly $47,165, its biggest one-edition gain since August, putting it about $3,140 (7.1%) above the December 5 low and about $3,415 above its record low of ~$43,751 heading into Sunday's weekly close. Stocks rebounded on a quiet options-expiration Friday (S&P +0.5% to 7,567.32), Brent held near $118 through a thirty-ninth straight quiet week in the Gulf and the 30-year mortgage held at 7.31%. The Bulls stunned the NBA-leading Spurs 111-107 on Norman Powell's late three, the Blackhawks beat Ottawa 5-1 in Düsseldorf to end a six-game skid, and the 11-2 Bears can clinch a playoff berth tonight in Buffalo. An ASH study finds 89% of late-pregnancy patients were iron deficient, most without anemia, and Chicago is breezy near 40 today with the 50s ahead of a Christmas Eve plunge.",
+      "stats": {
+        "btc": 47164.72,
+        "sp500": 7567.32,
+        "mortgage_30yr": "7.31%"
+      }
+    },
     {
       "edition": 198,
       "date": "2026-12-18",
