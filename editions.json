@@ -1,6 +1,19 @@
 {
-  "latest_edition": 199,
+  "latest_edition": 200,
   "editions": [
+    {
+      "edition": 200,
+      "date": "2026-12-20",
+      "day_of_week": "Sunday",
+      "filename": "2026-12-20.html",
+      "headline": "Bitcoin Slips 1.9% to About $46,270 Ahead of Its Weekly Close; the Bills End the Bears' Eight-Game Streak 34-28 and Chicago's Division Lead Shrinks to a Half-Game",
+      "teaser": "Bitcoin fell about 1.9% since Saturday's edition to roughly $46,273, giving back about a third of Friday's surge but staying about $2,246 (5.1%) above the December 5 low heading into tonight's weekly close, and about $1,727 shy of $48,000. Markets were closed, so Friday's S&P 500 close of 7,567.32 stands; Brent held near $118 through a fortieth straight quiet week in the Gulf, the 30-year mortgage stays at 7.31%, and Wednesday's PCE inflation report headlines a holiday-shortened week. Buffalo rallied from 14-0 down to beat the Bears 34-28 despite Caleb Williams' career-high 391 passing yards, leaving the 11-3 Bears a half-game ahead of Detroit and Minnesota with Green Bay up on Christmas Day; Cooper Flagg scored 48 as Dallas beat the Bulls 128-107, and the Blackhawks face Ottawa again this morning in Düsseldorf. A George Mason review of 22 studies finds fish most consistently linked to better mood, and Chicago is mostly sunny in the mid-40s with the 50s ahead of a Christmas Eve plunge.",
+      "stats": {
+        "btc": 46272.63,
+        "sp500": 7567.32,
+        "mortgage_30yr": "7.31%"
+      }
+    },
     {
       "edition": 199,
       "date": "2026-12-19",
