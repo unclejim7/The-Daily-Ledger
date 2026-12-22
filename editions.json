@@ -1,6 +1,19 @@
 {
-  "latest_edition": 201,
+  "latest_edition": 202,
   "editions": [
+    {
+      "edition": 202,
+      "date": "2026-12-22",
+      "day_of_week": "Tuesday",
+      "filename": "2026-12-22.html",
+      "headline": "The 10-Year Yield Tops 5% and Stocks Slip, but Bitcoin Steadies Near $45,550; Norman Powell Scores 40 as the Heat Hold Off the Bulls 128-122",
+      "teaser": "Bitcoin rose about 0.9% since Monday's edition to roughly $45,554, rebuilding its cushion to about $1,527 (3.5%) above the December 5 low and $1,803 (4.1%) above its record low of ~$43,751. The 10-year Treasury yield climbed back above 5% as January rate-hike odds held near 83%, and the S&P 500 slipped 0.3% to 7,541.18 while gold fell to a three-week low; Brent held near $118 as the Gulf calm stretched into a forty-second week, and the 30-year mortgage stays at 7.31% ahead of Wednesday's PCE inflation report. Norman Powell scored 40 against his old team but the Heat held off the 12-17 Bulls 128-122, and the 11-3 Bears bring back C.J. Gardner-Johnson for a thinned secondary ahead of Green Bay on Christmas Day. A small Aberdeen-Curtin study finds crash diets burned through twice as much protein early on, and Chicago is near-record warm in the mid-50s before possible severe storms Wednesday and a Christmas Eve in the 20s.",
+      "stats": {
+        "btc": 45553.89,
+        "sp500": 7541.18,
+        "mortgage_30yr": "7.31%"
+      }
+    },
     {
       "edition": 201,
       "date": "2026-12-21",
