@@ -1,6 +1,19 @@
 {
-  "latest_edition": 202,
+  "latest_edition": 203,
   "editions": [
+    {
+      "edition": 203,
+      "date": "2026-12-23",
+      "day_of_week": "Wednesday",
+      "filename": "2026-12-23.html",
+      "headline": "Bitcoin Jumps 3.7% to About $47,240 After a Daily Close Above $48,000; Stocks Edge Higher as PCE Inflation Arrives This Morning",
+      "teaser": "Bitcoin rose about 3.7% since Tuesday's edition to roughly $47,241 after Bitview's daily close came in near $48,251, its first close above the $48,000 ceiling since the December 9 Fed meeting, putting it about $3,490 (8.0%) above its record low of ~$43,751. The S&P 500 rose 0.2% to 7,556.27 as the 10-year Treasury yield eased to about 4.97%, and November's PCE inflation report lands at 7:30 a.m. with January rate-hike odds near 81%; Brent held near $118 as the Gulf calm stayed in its forty-second week, and the 30-year mortgage stays at 7.31%. The 12-17 Bulls get a rematch in Miami tonight, and the 11-3 Bears sign C.J. Gardner-Johnson to the practice squad ahead of Green Bay on Christmas Day. A University of Denver study of nearly 2,500 people links teen sports to better heart-health scores in adulthood, and Chicago could hit a record near 60 before severe storms this afternoon and a Christmas Eve in the upper 20s.",
+      "stats": {
+        "btc": 47241.12,
+        "sp500": 7556.27,
+        "mortgage_30yr": "7.31%"
+      }
+    },
     {
       "edition": 202,
       "date": "2026-12-22",
