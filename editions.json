@@ -1,6 +1,19 @@
 {
-  "latest_edition": 204,
+  "latest_edition": 205,
   "editions": [
+    {
+      "edition": 205,
+      "date": "2026-12-25",
+      "day_of_week": "Friday",
+      "filename": "2026-12-25.html",
+      "headline": "Bitcoin Tops $50,000 for the First Time Since December 4, Rising 4.1% to About $50,176 on Christmas Morning; the 11-3 Bears Host Green Bay at Noon With a Playoff Berth on the Line",
+      "teaser": "Bitcoin rose about 4.1% since Thursday's edition to roughly $50,176, its first edition above $50,000 since December 4, after Bitview's Thursday daily close came in near $49,033, putting it about $6,425 (14.7%) above its record low of ~$43,751. Stocks edged higher in Thursday's half session, with the S&P 500 adding 0.1% to 7,587.52, and U.S. markets are closed today for Christmas; Brent held near $118 as the Gulf calm stayed in its forty-second week, and the 30-year mortgage holds at 7.33% with the Fed's December minutes due Wednesday. The 11-3 Bears host the Packers at noon with Dillon Thieneman and Colston Loveland cleared but Kyler Gordon, Elijah Hicks and Coby Bryant out, and the Bulls host Detroit on Saturday. A UK Biobank study of 277,489 adults links loneliness and social isolation to as many as 5.8 fewer years free of depression and anxiety, and Chicago's Christmas is dry and breezy with a high near 38.",
+      "stats": {
+        "btc": 50176.48,
+        "sp500": 7587.52,
+        "mortgage_30yr": "7.33%"
+      }
+    },
     {
       "edition": 204,
       "date": "2026-12-24",
