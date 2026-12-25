@@ -11,56 +11,6 @@
 </head>
 <body>
 
-<div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
-<div class="holiday-sky">
-  <svg class="holiday-sleigh" viewBox="0 0 220 56" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Santa's sleigh flying with reindeer">
-    <g class="hs-shape" fill="currentColor" stroke="currentColor">
-      <ellipse cx="14" cy="34" rx="9" ry="5" stroke="none"/>
-      <circle cx="24" cy="28" r="4" stroke="none"/>
-      <line x1="22" y1="25" x2="19" y2="18" stroke-width="1.5"/>
-      <line x1="26" y1="25" x2="29" y2="18" stroke-width="1.5"/>
-      <line x1="19" y1="18" x2="16" y2="16" stroke-width="1.5"/>
-      <line x1="29" y1="18" x2="32" y2="16" stroke-width="1.5"/>
-      <line x1="10" y1="39" x2="8" y2="46" stroke-width="1.5"/>
-      <line x1="18" y1="39" x2="20" y2="46" stroke-width="1.5"/>
-
-      <ellipse cx="46" cy="30" rx="9" ry="5" stroke="none"/>
-      <circle cx="56" cy="24" r="4" stroke="none"/>
-      <line x1="54" y1="21" x2="51" y2="14" stroke-width="1.5"/>
-      <line x1="58" y1="21" x2="61" y2="14" stroke-width="1.5"/>
-      <line x1="42" y1="35" x2="40" y2="42" stroke-width="1.5"/>
-      <line x1="50" y1="35" x2="52" y2="42" stroke-width="1.5"/>
-
-      <ellipse cx="78" cy="34" rx="9" ry="5" stroke="none"/>
-      <circle cx="88" cy="28" r="4" stroke="none"/>
-      <line x1="86" y1="25" x2="83" y2="18" stroke-width="1.5"/>
-      <line x1="90" y1="25" x2="93" y2="18" stroke-width="1.5"/>
-      <line x1="74" y1="39" x2="72" y2="46" stroke-width="1.5"/>
-      <line x1="82" y1="39" x2="84" y2="46" stroke-width="1.5"/>
-
-      <ellipse cx="110" cy="30" rx="9" ry="5" stroke="none"/>
-      <circle cx="120" cy="24" r="4" stroke="none"/>
-      <line x1="118" y1="21" x2="115" y2="14" stroke-width="1.5"/>
-      <line x1="122" y1="21" x2="125" y2="14" stroke-width="1.5"/>
-      <line x1="106" y1="35" x2="104" y2="42" stroke-width="1.5"/>
-      <line x1="114" y1="35" x2="116" y2="42" stroke-width="1.5"/>
-
-      <line x1="24" y1="30" x2="155" y2="40" stroke-width="1" opacity="0.5"/>
-
-      <path d="M150,44 Q148,50 156,50 L190,50 Q198,50 196,44 Z" stroke="none"/>
-      <path d="M150,44 Q146,44 146,38" fill="none" stroke-width="2"/>
-      <circle cx="168" cy="33" r="6" stroke="none"/>
-      <rect x="159" y="37" width="20" height="11" rx="5" stroke="none"/>
-      <path d="M163,28 Q168,24 174,28 L172,31 Q168,29 165,31 Z" stroke="none"/>
-    </g>
-    <circle class="hs-nose" cx="124" cy="25" r="1.7"/>
-  </svg>
-  <div class="holiday-countdown">
-    <span class="hc-label">New Year 2027 In</span>
-    <span class="hc-time" id="nyeCountdown">calculating&hellip;</span>
-  </div>
-</div>
-
 <nav class="edition-nav">
   <a href="index.html">&larr; Latest Edition</a>
   <span class="nav-archive-label" style="justify-self:center;color:var(--gold);font-size:0.75rem;font-weight:700;letter-spacing:0.18em;">&#128193; Archive</span>
@@ -1779,50 +1729,6 @@
       if (empty) empty.style.display = anyVisible || !q ? 'none' : 'block';
     });
   }
-})();
-</script>
-
-<script>
-(function() {
-  var layer = document.getElementById('snowLayer');
-  if (layer) {
-    var glyphs = ['\u2745', '\u2746', '\u2022'];
-    var count = window.innerWidth < 600 ? 26 : 50;
-    for (var i = 0; i < count; i++) {
-      var f = document.createElement('span');
-      f.className = 'snowflake';
-      f.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
-      var size = 0.6 + Math.random() * 1.1;
-      var duration = 9 + Math.random() * 11;
-      var delay = Math.random() * duration;
-      var drift = Math.round(Math.random() * 100 - 50) + 'px';
-      f.style.left = (Math.random() * 100) + 'vw';
-      f.style.fontSize = size.toFixed(2) + 'rem';
-      f.style.opacity = (0.35 + Math.random() * 0.55).toFixed(2);
-      f.style.animationDuration = duration.toFixed(2) + 's';
-      f.style.animationDelay = '-' + delay.toFixed(2) + 's';
-      f.style.setProperty('--drift', drift);
-      layer.appendChild(f);
-    }
-  }
-
-  var target = new Date('2027-01-01T06:00:00Z').getTime();
-  var el = document.getElementById('nyeCountdown');
-  function tick() {
-    if (!el) return;
-    var diff = target - Date.now();
-    if (diff <= 0) {
-      el.textContent = 'Happy New Year!';
-      return;
-    }
-    var d = Math.floor(diff / 86400000);
-    var h = Math.floor((diff % 86400000) / 3600000);
-    var m = Math.floor((diff % 3600000) / 60000);
-    var s = Math.floor((diff % 60000) / 1000);
-    el.textContent = d + 'd ' + h + 'h ' + m + 'm ' + s + 's';
-  }
-  tick();
-  setInterval(tick, 1000);
 })();
 </script>
 
