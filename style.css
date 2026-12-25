@@ -937,18 +937,109 @@ img { max-width: 100%; display: block; }
 }
 .corrections-box p + p { margin-top: 0.4rem; }
 
+/* ---------- Holiday Decor (seasonal) ---------- */
+.snow-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 9000;
+}
+.snowflake {
+  position: absolute;
+  top: -5vh;
+  left: 0;
+  color: #eaf4ff;
+  text-shadow: 0 0 4px rgba(234, 244, 255, 0.6);
+  user-select: none;
+  will-change: transform;
+  animation-name: snow-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes snow-fall {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  100% { transform: translate(var(--drift, 20px), 120vh) rotate(180deg); }
+}
+.holiday-sky {
+  position: relative;
+  overflow: hidden;
+  height: 64px;
+  background: linear-gradient(180deg, #0a1730 0%, #16284a 100%);
+  border-bottom: 1px solid var(--gold);
+}
+.holiday-sky::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(1px 1px at 10% 30%, rgba(255,255,255,0.8), transparent),
+    radial-gradient(1px 1px at 25% 60%, rgba(255,255,255,0.6), transparent),
+    radial-gradient(1px 1px at 40% 20%, rgba(255,255,255,0.7), transparent),
+    radial-gradient(1px 1px at 60% 50%, rgba(255,255,255,0.5), transparent),
+    radial-gradient(1px 1px at 75% 25%, rgba(255,255,255,0.8), transparent),
+    radial-gradient(1px 1px at 90% 65%, rgba(255,255,255,0.6), transparent);
+  opacity: 0.8;
+}
+.holiday-sleigh {
+  position: absolute;
+  top: 6px;
+  left: -220px;
+  width: 190px;
+  height: auto;
+  animation: sleigh-fly 16s linear infinite;
+}
+.holiday-sleigh .hs-shape { fill: #ede4ce; }
+.holiday-sleigh .hs-nose { fill: var(--orange); }
+@keyframes sleigh-fly {
+  0%   { left: -220px; }
+  92%  { left: 105%; }
+  100% { left: 105%; }
+}
+.holiday-countdown {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: right;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+.holiday-countdown .hc-label {
+  display: block;
+  color: var(--gold);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+}
+.holiday-countdown .hc-time {
+  display: block;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #ede4ce;
+  font-family: 'Source Sans 3', sans-serif;
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 600px) {
   .weather-banner { flex-direction: column; text-align: center; }
   .weather-stats { justify-content: center; }
   .archive-entry { flex-direction: column; align-items: flex-start; }
+  .holiday-sky { height: 54px; }
+  .holiday-sleigh { width: 130px; top: 8px; }
+  .holiday-countdown { right: 0.6rem; }
+  .holiday-countdown .hc-label { font-size: 0.52rem; }
+  .holiday-countdown .hc-time { font-size: 0.78rem; }
   .otd-stamp { width: 52px; height: 52px; font-size: 0.52rem; }
   .otd-headline { max-width: 100%; }
 }
 
 /* ---------- Print ---------- */
 @media print {
-  .edition-nav, .ticker-wrap, .mode-toggle, .archive-search-wrap { display: none !important; }
+  .edition-nav, .ticker-wrap, .mode-toggle, .archive-search-wrap,
+  .holiday-sky, .snow-layer { display: none !important; }
   body { background: #fff; color: #111; }
   .masthead { border-bottom: 2px solid #111; }
   .masthead-title, .lead-headline, .otd-headline, .card h3,
