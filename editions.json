@@ -1,6 +1,19 @@
 {
-  "latest_edition": 206,
+  "latest_edition": 207,
   "editions": [
+    {
+      "edition": 207,
+      "date": "2026-12-27",
+      "day_of_week": "Sunday",
+      "filename": "2026-12-27.html",
+      "headline": "Bitcoin Edges Up 1.1% to About $49,614 Ahead of Tonight's Weekly Close as the $48,000 Line Holds; Isaiah Joe's 28 Lifts Detroit Past the Bulls 115-106",
+      "teaser": "Bitcoin rose about 1.1% since Saturday's edition to roughly $49,614 after Bitview's Saturday daily close near $49,171 made three straight daily finishes above $48,000, leaving it about $5,863 (13.4%) above its record low of ~$43,751 heading into tonight's weekly close. Markets reopen Monday with Thursday's S&P 500 close of 7,587.52 standing; Brent holds near $118 as the Gulf calm stays in its forty-second week, the 30-year mortgage holds at 7.33% and the Fed's December minutes arrive Wednesday. Isaiah Joe hit seven 3-pointers for a season-high 28 as short-handed Detroit beat the Bulls 115-106 despite Caleb Wilson's return, the Blackhawks host Philadelphia at 2 p.m., and the 12-3 Bears watch Detroit host the Giants Monday night. A Norwegian trial of 295 adults finds a year of structured exercise cut atrial fibrillation burden by 45%, and Chicago's morning rain gives way to clearing skies and a high near 44.",
+      "stats": {
+        "btc": 49614.2,
+        "sp500": 7587.52,
+        "mortgage_30yr": "7.33%"
+      }
+    },
     {
       "edition": 206,
       "date": "2026-12-26",
