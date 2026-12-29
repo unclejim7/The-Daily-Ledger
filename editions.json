@@ -1,6 +1,19 @@
 {
-  "latest_edition": 207,
+  "latest_edition": 208,
   "editions": [
+    {
+      "edition": 208,
+      "date": "2026-12-29",
+      "day_of_week": "Tuesday",
+      "filename": "2026-12-29.html",
+      "headline": "Bitcoin Slips 2.6% to About $48,346 After Its First Weekly Close Above $48,000 Since Early December; the Lions Beat the Giants 17-10, Setting Up a Showdown for First Place at Soldier Field",
+      "teaser": "Bitcoin fell about 2.6% since Sunday's edition to roughly $48,346 after Bitview's Sunday weekly close near $49,060 marked its first weekly finish above $48,000 since early December, leaving it about $346 above that line and $4,595 (10.5%) above its record low of ~$43,751 ahead of Thursday's yearly close. The S&P 500 fell 0.4% to 7,557.20 as the 10-year yield climbed back toward 5%; Brent holds near $118 as the Gulf calm enters its forty-third week, the 30-year mortgage holds at 7.33% and the Fed's December minutes arrive Wednesday. Jahmyr Gibbs scored twice as Detroit beat the Giants 17-10 to pull even with the 12-3 Bears ahead of Sunday's first-place showdown at Soldier Field, Frank Nazar's two late goals lifted the Blackhawks past Philadelphia 3-1 before tonight's home game against Vegas, and the Bulls visit Atlanta. A UT Southwestern study of 37,080 adults finds only about 2.5% of Americans used blood-pressure-lowering salt substitutes by 2020, and Chicago is gray and breezy near 41 before a sunny, mild run through New Year's Day.",
+      "stats": {
+        "btc": 48346.06,
+        "sp500": 7557.2,
+        "mortgage_30yr": "7.33%"
+      }
+    },
     {
       "edition": 207,
       "date": "2026-12-27",
