@@ -1,8 +1,8 @@
 {
-  "latest_edition": 209,
+  "latest_edition": 210,
   "editions": [
     {
-      "edition": 209,
+      "edition": 210,
       "date": "2026-12-30",
       "day_of_week": "Wednesday",
       "filename": "2026-12-30.html",
@@ -15,7 +15,7 @@
       }
     },
     {
-      "edition": 208,
+      "edition": 209,
       "date": "2026-12-29",
       "day_of_week": "Tuesday",
       "filename": "2026-12-29.html",
@@ -24,6 +24,19 @@
       "stats": {
         "btc": 48346.06,
         "sp500": 7557.2,
+        "mortgage_30yr": "7.33%"
+      }
+    },
+    {
+      "edition": 208,
+      "date": "2026-12-28",
+      "day_of_week": "Monday",
+      "filename": "2026-12-28.html",
+      "headline": "Bitcoin Clears Its First Weekly Close Above $48,000, Then Eases to About $48,651 as the Blackhawks Beat Philadelphia 3-1; the 12-3 Bears Await Monday Night's Lions-Giants Game",
+      "teaser": "Bitcoin's weekly close Sunday came in near $49,060, its first finish above $48,000 since early December, before easing to about $48,651 by Monday morning -- still a fifth straight daily close above the line and about 11.2% above its record low of ~$43,751. U.S. markets reopen for a four-session final week with Thursday's closes still standing (S&P 7,587.52), Brent holds near $118 through a forty-second straight quiet week in the Gulf, and the 30-year mortgage stays at 7.33% with the Fed's December minutes due Wednesday. Frank Nazar's two late goals lifted the Blackhawks past Philadelphia 3-1, the 13-18 Bulls prepare for Tuesday at Atlanta, and the 12-3 Bears will be watching Monday Night Football from Detroit, where a Lions win over the Giants would even the NFC North race heading into next Sunday's showdown at Soldier Field. A new analysis ties habitual caffeine intake to shorter but not worse-rated sleep, and Chicago turns partly sunny near 44.",
+      "stats": {
+        "btc": 48650.68,
+        "sp500": 7587.52,
         "mortgage_30yr": "7.33%"
       }
     },
