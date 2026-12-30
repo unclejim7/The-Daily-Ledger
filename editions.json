@@ -1,6 +1,19 @@
 {
-  "latest_edition": 208,
+  "latest_edition": 209,
   "editions": [
+    {
+      "edition": 209,
+      "date": "2026-12-30",
+      "day_of_week": "Wednesday",
+      "filename": "2026-12-30.html",
+      "headline": "Bitcoin Dips Below $48,000 at Tuesday's Close, Then Climbs Back to About $48,669 as the Fed's December Minutes Arrive Today; Vegas Scores Twice Shorthanded to Beat the Blackhawks 5-2",
+      "teaser": "Bitcoin rose about 0.7% since Tuesday's edition to roughly $48,669, back above $48,000 after Bitview's Tuesday daily close near $47,925 ended a five-day run of finishes above that line, leaving it about $4,918 (11.2%) above its record low of ~$43,751 a day before Thursday's yearly close. The S&P 500 rose 0.3% to 7,579.87 as the 10-year yield eased to about 4.96%, and the Fed's December minutes land at 1 p.m. with January hike odds near 83%; Brent holds near $118 as the Gulf calm stays in its forty-third week, and the 30-year mortgage holds at 7.33%. Mark Stone and Jonas Rondbjerg scored shorthanded 54 seconds apart as Vegas beat the Blackhawks 5-2, Nickeil Alexander-Walker's 28 sent the Bulls to a 112-111 loss in Atlanta before tonight's home game against Boston, and the 12-3 Bears prepare for Sunday's first-place showdown with Detroit. A Yale study links childhood scoliosis to higher odds of heart-rhythm, valve and heart-failure problems in adulthood, and Chicago is sunny and crisp near 39 before a mild, breezy New Year's Eve in the mid-40s.",
+      "stats": {
+        "btc": 48668.94,
+        "sp500": 7579.87,
+        "mortgage_30yr": "7.33%"
+      }
+    },
     {
       "edition": 208,
       "date": "2026-12-29",
