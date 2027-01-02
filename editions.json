@@ -1,6 +1,19 @@
 {
-  "latest_edition": 211,
+  "latest_edition": 212,
   "editions": [
+    {
+      "edition": 212,
+      "date": "2027-01-02",
+      "day_of_week": "Saturday",
+      "filename": "2027-01-02.html",
+      "headline": "Bitcoin Slides Back Below $48,000 to About $47,158 After a Yearly Close Near $49,203 Left 2026 Down 43.6%; Oliver Moore Scores Twice as the Blackhawks Beat Boston 3-2 on New Year's Day",
+      "teaser": "Bitcoin fell about 7.7% since Thursday's edition to roughly $47,158 after Bitview's yearly close near $49,203 sealed a 43.6% loss for 2026 and a New Year's Day close near $47,367 put it back below $48,000, leaving it about $3,407 (7.8%) above its December 16 low of ~$43,751. The S&P 500 slipped 0.3% to 7,602.48 in the year's final session as the 10-year yield edged up to about 4.93%; Brent holds near $118 as the Gulf calm stays in its forty-third week, the 30-year mortgage holds at 7.29%, and Monday's manufacturing survey and Friday's December jobs report lead the first week of 2027. Oliver Moore scored twice and Drew Commesso made 28 saves as the Blackhawks beat Boston 3-2 at the United Center, the Bulls host the Lakers tonight, and the 12-3 Bears face the 12-3 Lions Sunday with the NFC North and the No. 2 seed on the line. A Stockholm University study of New Year's resolutions finds 59% of people were still keeping theirs a year later, and Chicago is mostly sunny near 41 before a breezy Sunday near 44 and Monday rain.",
+      "stats": {
+        "btc": 47158.19,
+        "sp500": 7602.48,
+        "mortgage_30yr": "7.29%"
+      }
+    },
     {
       "edition": 211,
       "date": "2026-12-31",
